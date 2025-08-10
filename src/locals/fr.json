@@ -1,0 +1,15 @@
+{
+  "home": "Accueil",
+  "services": "Services",
+  "providers": "Fournisseurs",
+  "about": "À propos",
+  "login": "Connexion",
+  "getStarted": "Commencer",
+  "dashboard": "Tableau de bord",
+  "profile": "Profil",
+  "profileSettings": "Paramètres du profil",
+  "signOut": "Déconnexion",
+  "language": "Langue",
+  "openMenu": "Ouvrir le menu",
+  "welcome": "Bienvenue"
+}
